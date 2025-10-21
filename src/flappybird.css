@@ -16,7 +16,7 @@ body {
   align-items: center;
 }
 
-/*add a simple border so we can see the canvas clearly */
+/* add a simple border so we can see the canvas clearly */
 #game {
   border: 2pxsolid #db2a2a background-color #edb3c2;
   background: url(flappybirdbg.png) no-repeat center;

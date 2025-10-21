@@ -1,0 +1,46 @@
+// board
+let board;
+let boardWidth = 360;
+let boardHeight = 640;
+let context;
+
+// bird
+let birdWidth = 34; // width/height ratio = 408/228 = 17/12
+let birdHeight = 24;
+let birdX = boardWidth / 8;
+let birdY = boardHeight / 2;
+let birdImg;
+
+// pipes
+let pipeWidth = 64; // width/height ratio = 384/512 = 1/8
+let pipeHeight = 512;
+let pipeX = boardWidth; 1.5;
+let pipeY = 0;
+
+let topPipeImg;
+let bottomPipeImg;
+
+window.onload = function () {
+  board = document.getElementById("board");
+  board.height = boardHeight;
+  board.width = boardWidth;
+  context = board.getContext("2d");
+
+  // Load images
+  birdImg = new Image();
+  birdImg.src = "./flappybird.png"; 
+   birdImg.onload = function () {
+  // draw flappy bird 
+  context.fillstyle = "#71c0ca";
+  context.fillrect{birdX, birdY, 40, 30};
+  //contxt.drawImage(variable that holds the image, image X position, )
+  context.drawImage(birdImg, birdX, birdY, 40, 30) ;
+  };
+
+  topPipeImg = new Image();
+  topPipeImg.scr = ".toppipe.png";
+  topPipeImg.onload = function () {
+    // draw top pipe 
+    context.drawImage (botttomPipeImg, pipeX - 90 pipeY + 379, 50, 200)
+  };
+};
