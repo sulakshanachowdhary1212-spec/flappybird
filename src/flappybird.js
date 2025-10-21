@@ -14,7 +14,8 @@ let birdImg;
 // pipes
 let pipeWidth = 64; // width/height ratio = 384/512 = 1/8
 let pipeHeight = 512;
-let pipeX = boardWidth; 1.5;
+let pipeX = boardWidth;
+1.5;
 let pipeY = 0;
 
 let topPipeImg;
@@ -28,19 +29,17 @@ window.onload = function () {
 
   // Load images
   birdImg = new Image();
-  birdImg.src = "./flappybird.png"; 
-   birdImg.onload = function () {
-  // draw flappy bird 
-  context.fillstyle = "#71c0ca";
-  context.fillrect{birdX, birdY, 40, 30};
-  //contxt.drawImage(variable that holds the image, image X position, )
-  context.drawImage(birdImg, birdX, birdY, 40, 30) ;
+  birdImg.src = "./flappybird.png";
+  birdImg.onload = function () {
+    // draw flappy bird
+    //contxt.drawImage(variable that holds the image, image X position, )
+    context.drawImage(birdImg, birdX, birdY, birdWidth, birdHeight);
   };
 
   topPipeImg = new Image();
   topPipeImg.scr = ".toppipe.png";
   topPipeImg.onload = function () {
-    // draw top pipe 
-    context.drawImage (botttomPipeImg, pipeX - 90 pipeY + 379, 50, 200)
+    // draw top pipe
+    context.drawImage(topPipeImg, pipeX - 90, pipeY + 379, 50, 200);
   };
 };
